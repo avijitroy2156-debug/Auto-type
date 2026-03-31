@@ -1,0 +1,5 @@
+pyautogui
+python-xlib
+python3-tk
+tk-dev
+libx11-dev
